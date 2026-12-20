@@ -5,6 +5,7 @@ import {
   profile,
   projects,
 } from "@/content/profile";
+import { CopyEmailButton } from "@/components/copy-email-button";
 
 function ExternalLink({
   href,
@@ -34,10 +35,10 @@ export function Portfolio() {
           <div>
             <p className="availability"><i /> Available for the right role</p>
             <h1>{profile.name}</h1>
-            <h2>Frontend-focused full-stack engineer.</h2>
+            <h2>AI engineer.</h2>
             <p className="intro">
-              I build fast, thoughtful interfaces for complex products—from
-              real-time AI systems to data-heavy SaaS.
+            I build end-to-end AI-powered products, 
+            combining intelligent systems, scalable backend architecture, and thoughtful engineering.
             </p>
             <nav aria-label="Portfolio sections">
               <a href="#about"><span>01</span>About</a>
@@ -48,7 +49,7 @@ export function Portfolio() {
           </div>
           <div className="rail-footer">
             <div className="rail-links">
-              <a href={`mailto:${profile.email}`}>Email</a>
+              <CopyEmailButton email={profile.email}>Email</CopyEmailButton>
               <ExternalLink href={profile.github}>GitHub</ExternalLink>
               <ExternalLink href={profile.linkedin}>LinkedIn</ExternalLink>
             </div>
@@ -60,22 +61,17 @@ export function Portfolio() {
             <p className="mobile-section-label">About</p>
             <h2 className="sr-only" id="about-title">About</h2>
             <p>
-              I&apos;m a full-stack engineer specialising in React, Next.js,
-              TypeScript, and scalable frontend architecture. At SpyCraft, I
-              own core product experiences across AI chat, advertising data,
-              analytics, and asynchronous reports.
+              I&apos;m an AI Engineer focused on building intelligent systems using Python, LLMs, and modern AI frameworks. At SpyCraft, I work on AI-powered product experiences across conversational AI, advertising intelligence, analytics, and automated reporting.
             </p>
             <p>
-              My best work sits where engineering and product design meet:
-              making slow systems feel responsive, turning complicated
-              workflows into clear interfaces, and leaving the codebase easier
-              to change than I found it.
+            My best work sits at the intersection of AI engineering and product development: building LLM-powered applications, designing intelligent workflows, integrating AI into real-world products, and turning complex data into actionable insights. 
+            I care about building systems that are reliable, scalable, and genuinely useful.
             </p>
             <div className="quick-facts">
-              <div><strong>40%</strong><span>less pagination wait</span></div>
-              <div><strong>35%</strong><span>faster time to interactive</span></div>
-              <div><strong>25%</strong><span>fewer API calls</span></div>
-            </div>
+            <div><strong>LLMs</strong><span>AI-powered product experiences</span></div>
+            <div><strong>RAG</strong><span>Context-aware information retrieval</span></div>
+            <div><strong>Agents</strong><span>Tool-calling and intelligent workflows</span></div>
+          </div>
           </section>
 
           <section className="compact-section" id="work" aria-labelledby="experience-title">
@@ -155,12 +151,14 @@ export function Portfolio() {
 
           <section className="compact-section compact-contact" id="contact" aria-labelledby="contact-title">
             <p className="mobile-section-label">Contact</p>
-            <h2 id="contact-title">Let&apos;s make the complicated feel simple.</h2>
+            <h2 id="contact-title">Building intelligent systems that solve real problems.</h2>
             <p>
-              I&apos;m looking for a product engineering role where frontend
-              architecture, performance, and interface craft matter.
+              I&apos;m looking for an AI Engineering role where LLMs, agentic workflows, retrieval systems,
+               and strong software engineering come together to build useful products.
             </p>
-            <a href={`mailto:${profile.email}`}>{profile.email} <span>↗</span></a>
+            <CopyEmailButton email={profile.email} copiedLabel="Copied to clipboard">
+              {profile.email}
+            </CopyEmailButton>
           </section>
 
           <footer className="compact-footer">

@@ -4,7 +4,7 @@ export const profile = {
   role: "Full-stack engineer",
   email: "shlokvm@gmail.com",
   linkedin: "https://www.linkedin.com/in/shlok-mehroliya-2995b120a/",
-  github: "https://github.com/ShlokM08",
+  github: "https://github.com/Shlok7911",
 } as const;
 
 export type OutLink = {
@@ -30,8 +30,8 @@ export const experience: {
   tags: string[];
 }[] = [
   {
-    date: "Oct 2025 — Present",
-    role: "Full-stack Engineer",
+    date: "Oct 2025 — Nov 2026",
+    role: "Lead Full-stack Engineer",
     company: "SpyCraft",
     summary:
       "Own the frontend of a production AI product, from the ads library and streaming chat through analytics and reports.",
@@ -69,6 +69,35 @@ export const projects: {
   links: OutLink[];
 }[] = [
   {
+    name: "Relay",
+    date: "",
+    kind: "ENTERPRISE AI ASSISTANT",
+    summary:
+      "An enterprise AI assistant combining RAG, agentic workflows, and natural-language analytics to query company documents and structured data with grounded, evidence-backed answers.",
+      tags: ["Python", "FastAPI", "LangGraph", "LangChain", "PostgreSQL", "pgvector"],
+    mark: "audio",
+    links: [
+      {
+        label: "Demo",
+        href: "https://drive.google.com/file/d/1e6KHYV7kEjy0Xa7nIkRpt1QsHNxuDiIi/view?usp=sharing",
+      },
+      { label: "Code", href: "https://github.com/Shlok7911/relay" },
+      {
+        label: "Live Now!",
+        href: "https://relay-git-main-shlok-projects.vercel.app/overview",
+      },]
+  },
+  {
+    name: "Storify",
+    date: "",
+    kind: "Music recommendations",
+    summary:
+      "An emotion-aware music engine. CNN and RNN models raised emotion detection from 40% to 67%, then Spotify turns that signal into a recommendation.",
+    tags: ["Python", "CNN", "RNN", "scikit-learn", "Spotify API"],
+    mark: "audio",
+    links: [{ label: "Code", href: "https://github.com/ShlokM08/IR_Project" }],
+  },
+  {
     name: "Jalsa",
     date: "",
     kind: "Restaurant platform",
@@ -98,20 +127,11 @@ export const projects: {
     tags: ["React", "TypeScript", "PostgreSQL", "Prisma", "JWT"],
     mark: "route",
     links: [
-      { label: "Live", href: "https://red-route-voau.vercel.app/" },
+      { label: "Live Now!", href: "https://red-route-voau.vercel.app/" },
       { label: "Code", href: "https://github.com/ShlokM08/RedRoute" },
     ],
   },
-  {
-    name: "Storify",
-    date: "",
-    kind: "Music recommendations",
-    summary:
-      "An emotion-aware music engine. CNN and RNN models raised emotion detection from 40% to 67%, then Spotify turns that signal into a recommendation.",
-    tags: ["Python", "CNN", "RNN", "scikit-learn", "Spotify API"],
-    mark: "audio",
-    links: [{ label: "Code", href: "https://github.com/ShlokM08/IR_Project" }],
-  },
+  
 ];
 
 export const achievements: { label: string; detail: string }[] = [
@@ -129,7 +149,7 @@ export const achievements: { label: string; detail: string }[] = [
 ];
 
 export const spycraft = {
-  facts: ["SpyCraft", "Full-stack engineer", "Oct 2025 – Present"],
+  facts: ["SpyCraft", "Lead Full-stack engineer", "Oct 2025 – Nov 2026"],
   title: "The product cannot freeze while the data is still arriving.",
   lede: "I own the frontend architecture at SpyCraft. The ads library, the streaming chat, and the report pipeline all have to stay responsive while the data is still in motion.",
   streamTitle: "How a reply reaches the screen",
@@ -244,12 +264,12 @@ export const earlierWork: {
 
 export const practice: { label: string; value: string }[] = [
   {
-    label: "Frontend",
-    value: "React, Next.js, TypeScript, JavaScript",
+    label: "Frontend & Backend",
+    value: "React, Next.js, TypeScript, JavaScript, Python, FastAPI",
   },
   {
-    label: "Backend",
-    value: "Node.js, Python, Java, REST",
+    label: "AI",
+    value: "Python, LangGraph, LangChain, PostgreSQL, pgvector",
   },
   {
     label: "Data",
@@ -298,7 +318,7 @@ export const record: {
 ];
 
 export const backgroundLede =
-  "Computer science at IIIT Delhi, then a lecture series on human–computer interaction. The same standard shows up in the work above: a clear order, a fast path, and nothing on screen that has not earned its place.";
+  "Computer Science graduate from IIIT Delhi with a foundation in software engineering, machine learning, and human–computer interaction. I enjoy turning complex technical ideas into intelligent, reliable systems that solve real-world problems.";
 
 export const contactLede =
-  "I am looking for a senior product engineering role. The kind where the frontend architecture is part of the job, from the first requirement through production.";
+  "I am looking for an AI Engineering role where LLMs, agentic systems, and strong software engineering come together to build intelligent products, from the first architectural decision through production.";
